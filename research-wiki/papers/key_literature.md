@@ -1,0 +1,6 @@
+# Key Literature Anchors
+
+- **CTDE & Credit Assignment**: Lowe et al. (MADDPG, NeurIPS 2017), Foerster et al. (COMA, AAAI 2018), Rashid et al. (QMIX, ICML 2018), Son et al. (QTRAN, ICML 2019), Wang et al. (QPLEX, ICLR 2021), Yu et al. (MAPPO, NeurIPS 2022), Castellini et al. (Coordination Graphs, AAMAS 2019), Böhmer et al. (DCG, ICML 2020).
+- **Graph MARL**: Jiang et al. (DGN, ICLR 2020), Sukhbaatar et al. (CommNet, NeurIPS 2016), Singh et al. (IC3Net, ICLR 2019), Das et al. (TarMAC, ICML 2019), Niu et al. (MAGIC, NeurIPS 2021), Nayak et al. (InforMARL, ICML 2023), Bettini et al. (HetGPPO, 2023).
+- **Spectral/Signed GNNs & Heterophily**: Harary (Signed Balance, 1953), Kunegis et al. (Signed Spectral Analysis, SDM 2010), Kipf & Welling (GCN, ICLR 2017), Veličković et al. (GAT, ICLR 2018), Derr et al. (SGCN, ICDM 2018), Zhu et al. (H2GCN, NeurIPS 2020), Chien et al. (GPR-GNN, ICLR 2021), Bo et al. (FAGCN, AAAI 2021), Oono & Suzuki (GNN Oversmoothing, ICLR 2020), Cai & Wang (Dirichlet Energy, 2020), Rusch et al. (GraphCON, ICML 2022), Bodnar et al. (Sheaf Diffusion, NeurIPS 2022).
+- **Equivariance & Symmetry Breaking**: Sato et al. (Random Features GNN, SDM 2021), Abboud et al. (RNI-GNN, IJCAI 2021), Morris et al. (WL Expressivity Survey, 2022).

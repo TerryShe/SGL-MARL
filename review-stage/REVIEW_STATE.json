@@ -1,0 +1,40 @@
+{
+  "project": "SGL-MARL",
+  "venue": "CVPR 2026",
+  "max_rounds": 4,
+  "completed_rounds": 3,
+  "stopping_criterion": "score >= 6.0 and verdict in ['ready', 'almost']",
+  "status": "passed",
+  "final_score": 7.3,
+  "final_verdict": "ready",
+  "rounds": [
+    {
+      "round": 1,
+      "reviewer": "openai/codex/gpt-6.3-astra (high, reviewer2)",
+      "score": 3.5,
+      "verdict": "not ready",
+      "records_verified": 243,
+      "table_cells_verified": 140,
+      "artifact": "paper/round1/main_round1.pdf"
+    },
+    {
+      "round": 2,
+      "reviewer": "openai/codex/gpt-6.3-astra (high, reviewer2)",
+      "score": 5.0,
+      "verdict": "not ready",
+      "records_verified": 274,
+      "table_cells_verified": 160,
+      "artifact": "paper/round2/main_round2.pdf"
+    },
+    {
+      "round": 3,
+      "reviewer": "aris-fresh-context-forensic-subagent (f17e53a1-22b9-4c72-b969-3fca2e4d99ab; codex quota 0.0% fallback per ANTIGRAVITY_ADAPTATION_CN.md)",
+      "score": 7.3,
+      "verdict": "ready",
+      "records_verified": 359,
+      "table_cells_verified": 202,
+      "checkpoints_verified": 25,
+      "artifact": "paper/round3/main_round3.pdf"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+# Bytecode & Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Exclude local manuscript LaTeX sources & draft PDFs from public code repo
+# (Keep only generated figures and standalone supplementary.pdf tracked)
+paper/*
+!paper/figures/
+!paper/figures/*.pdf
+!paper/supplementary.pdf
+
+# Temporary OS files
+.DS_Store
+Thumbs.db
